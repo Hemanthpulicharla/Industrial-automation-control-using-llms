@@ -1,0 +1,25 @@
+# Quanser Coupled Tanks (Standard Benchmark Parameters)
+# Units are strictly in SI (meters, seconds, cm^2 converted to m^2)
+
+tank:
+  g: 9.81              # m/s^2
+  A1: 0.0154         # m^2 (Cross-sectional area of Tank 1)
+  A2: 0.0154         # m^2 (Cross-sectional area of Tank 2)
+  a1: 0.00005     # m^2 (Outflow orifice of Tank 1)
+  a2: 0.00005     # m^2 (Outflow orifice of Tank 2)
+  #pump_max_flow: 0.0004      # m^3/s
+
+operating_point:
+  h1_nom: 0.15               # m (Nominal height tank 1)
+  h2_nom: 0.10               # m (Nominal height tank 2)
+
+simulation:
+  dt: 0.1                    # seconds (Controller sampling time)
+  t_final: 200.0             # seconds
+  noise_variance: 0.001      # Sensor measurement noise
+
+action_space:
+  # The bounded menu the SLM/Oracle will be allowed to choose from
+  pump_steps: [-0.05, -0.02, 0.0, 0.02, 0.05] # Fractional changes to base pump effort
+  pid_p_adjust: [0.8, 1.0, 1.2]               # Multipliers for Proportional gain
+  pid_i_adjust: [0.8, 1.0, 1.2]               # Multipliers for Integral gain

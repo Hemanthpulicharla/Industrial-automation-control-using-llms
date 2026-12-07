@@ -1,0 +1,96 @@
+{
+  "canonical": [
+    {
+      "scenario": "No Fault (Step 0.06->0.12)",
+      "disc_action": "maintain_lqr",
+      "disc_cost": 0.06465995745154902,
+      "nmpc_cost": 0.03489615499708813,
+      "abs_penalty": 0.02976380245446089,
+      "rel_penalty_pct": 85.29249843412403,
+      "disc_feasible": true,
+      "nmpc_feasible": true,
+      "disc_ms": 2891.7731999999887,
+      "nmpc_ms": 16760.5834660003
+    },
+    {
+      "scenario": "Blockage a1 (40%, ID)",
+      "disc_action": "aggressive_pi",
+      "disc_cost": 0.03613453883721969,
+      "nmpc_cost": 0.010297619726512776,
+      "abs_penalty": 0.025836919110706916,
+      "rel_penalty_pct": 250.9018569037451,
+      "disc_feasible": true,
+      "nmpc_feasible": true,
+      "disc_ms": 1315.5947139998716,
+      "nmpc_ms": 8314.628413999799
+    },
+    {
+      "scenario": "Blockage a1 (60%, Bench)",
+      "disc_action": "aggressive_pi",
+      "disc_cost": 0.1377449182408093,
+      "nmpc_cost": 0.0522140617443304,
+      "abs_penalty": 0.0855308564964789,
+      "rel_penalty_pct": 163.8080885476529,
+      "disc_feasible": true,
+      "nmpc_feasible": true,
+      "disc_ms": 1314.5509569999376,
+      "nmpc_ms": 6250.511193999955
+    },
+    {
+      "scenario": "Blockage a2 (40%, Outlet)",
+      "disc_action": "aggressive_pi",
+      "disc_cost": 0.17587222180682852,
+      "nmpc_cost": 0.0736969690465971,
+      "abs_penalty": 0.10217525276023141,
+      "rel_penalty_pct": 138.64240834060362,
+      "disc_feasible": true,
+      "nmpc_feasible": true,
+      "disc_ms": 2063.196654999956,
+      "nmpc_ms": 6360.281502000362
+    },
+    {
+      "scenario": "Leak Tank 2 (2.5e-5 m2)",
+      "disc_action": "aggressive_pi",
+      "disc_cost": 0.15728992884751436,
+      "nmpc_cost": 0.03254835653650111,
+      "abs_penalty": 0.12474157231101325,
+      "rel_penalty_pct": 383.2499873568816,
+      "disc_feasible": true,
+      "nmpc_feasible": true,
+      "disc_ms": 1285.5504959998143,
+      "nmpc_ms": 7716.185806999874
+    },
+    {
+      "scenario": "Pump Degrad (50%)",
+      "disc_action": "maintain_lqr",
+      "disc_cost": 0.05834605803852782,
+      "nmpc_cost": 0.031212632168263747,
+      "abs_penalty": 0.027133425870264072,
+      "rel_penalty_pct": 86.93091221525586,
+      "disc_feasible": true,
+      "nmpc_feasible": true,
+      "disc_ms": 1362.5367429999642,
+      "nmpc_ms": 6196.311677000267
+    }
+  ],
+  "dataset_sample": {
+    "id_test": {
+      "n_evaluated": 10,
+      "median_abs_penalty": 0.002785912088392171,
+      "mean_abs_penalty": 0.0987804630594791,
+      "median_rel_penalty_pct": 185.44532391737468,
+      "mean_rel_penalty_pct": 775.2811340792459,
+      "mean_nmpc_ms": 6692.205189399965,
+      "mean_5act_ms": 1522.094297700005
+    },
+    "ood_test": {
+      "n_evaluated": 10,
+      "median_abs_penalty": 0.20062707093946316,
+      "mean_abs_penalty": 0.25827896305089615,
+      "median_rel_penalty_pct": 216.9174193148079,
+      "mean_rel_penalty_pct": 853.8099620626657,
+      "mean_nmpc_ms": 8651.148898799966,
+      "mean_5act_ms": 1422.7315873999487
+    }
+  }
+}
